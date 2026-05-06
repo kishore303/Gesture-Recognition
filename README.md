@@ -153,11 +153,7 @@ Contributions are welcome! Please feel free to submit pull requests or open issu
 - [OpenCV Documentation](https://docs.opencv.org/)
 - [MediaPipe Documentation](https://developers.google.com/mediapipe)
 
-## Author
 
-**Your Name / Organization**
-
-For questions or support, please open an issue on the repository.
 
 ---
 
